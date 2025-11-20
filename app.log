@@ -1,0 +1,679 @@
+2025-11-19 20:01:11,811 [WARNING]  * Debugger is active!
+2025-11-19 20:01:11,817 [INFO]  * Debugger PIN: 597-475-166
+2025-11-19 20:01:28,036 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\__init__.py', reloading
+2025-11-19 20:01:28,040 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\app.py', reloading
+2025-11-19 20:01:28,068 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\sansio\\app.py', reloading
+2025-11-19 20:01:28,079 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\sansio\\scaffold.py', reloading
+2025-11-19 20:01:28,133 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\globals.py', reloading
+2025-11-19 20:01:28,134 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\sessions.py', reloading
+2025-11-19 20:01:29,384 [WARNING]  * Debugger is active!
+2025-11-19 20:01:29,389 [INFO]  * Debugger PIN: 597-475-166
+2025-11-19 20:05:12,578 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-19 20:05:12,578 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-19 20:05:12,587 [INFO]  * Restarting with watchdog (windowsapi)
+2025-11-19 20:05:13,037 [WARNING]  * Debugger is active!
+2025-11-19 20:05:13,041 [INFO]  * Debugger PIN: 597-475-166
+2025-11-19 21:52:39,836 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-19 21:52:39,836 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-19 21:52:39,860 [INFO]  * Restarting with watchdog (windowsapi)
+2025-11-19 21:52:43,623 [WARNING]  * Debugger is active!
+2025-11-19 21:52:43,633 [INFO]  * Debugger PIN: 597-475-166
+2025-11-19 21:55:17,944 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-19 21:55:17,944 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-19 21:55:17,967 [INFO]  * Restarting with watchdog (windowsapi)
+2025-11-19 21:55:22,141 [WARNING]  * Debugger is active!
+2025-11-19 21:55:22,150 [INFO]  * Debugger PIN: 597-475-166
+2025-11-19 21:57:06,811 [INFO] 127.0.0.1 - - [19/Nov/2025 21:57:06] "GET / HTTP/1.1" 200 -
+2025-11-19 21:57:06,849 [INFO] 127.0.0.1 - - [19/Nov/2025 21:57:06] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 21:57:24,425 [INFO] 127.0.0.1 - - [19/Nov/2025 21:57:24] "GET /login HTTP/1.1" 200 -
+2025-11-19 21:57:24,468 [INFO] 127.0.0.1 - - [19/Nov/2025 21:57:24] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 21:57:27,178 [INFO] 127.0.0.1 - - [19/Nov/2025 21:57:27] "POST /login HTTP/1.1" 200 -
+2025-11-19 21:57:27,226 [INFO] 127.0.0.1 - - [19/Nov/2025 21:57:27] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 21:57:33,501 [INFO] 127.0.0.1 - - [19/Nov/2025 21:57:33] "POST /login HTTP/1.1" 200 -
+2025-11-19 21:57:33,557 [INFO] 127.0.0.1 - - [19/Nov/2025 21:57:33] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 21:57:52,083 [INFO] 127.0.0.1 - - [19/Nov/2025 21:57:52] "POST /login HTTP/1.1" 200 -
+2025-11-19 21:57:52,196 [INFO] 127.0.0.1 - - [19/Nov/2025 21:57:52] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 21:58:05,476 [INFO] 127.0.0.1 - - [19/Nov/2025 21:58:05] "POST /login HTTP/1.1" 200 -
+2025-11-19 21:58:05,535 [INFO] 127.0.0.1 - - [19/Nov/2025 21:58:05] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 21:58:22,562 [INFO] 127.0.0.1 - - [19/Nov/2025 21:58:22] "POST /login HTTP/1.1" 200 -
+2025-11-19 21:58:22,617 [INFO] 127.0.0.1 - - [19/Nov/2025 21:58:22] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:04:37,405 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\__init__.py', reloading
+2025-11-19 22:04:37,409 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\__init__.py', reloading
+2025-11-19 22:04:37,420 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\app.py', reloading
+2025-11-19 22:04:37,506 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\sansio\\app.py', reloading
+2025-11-19 22:04:37,541 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\sansio\\scaffold.py', reloading
+2025-11-19 22:04:37,621 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\templating.py', reloading
+2025-11-19 22:04:37,630 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\jinja2\\__init__.py', reloading
+2025-11-19 22:04:37,634 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\jinja2\\environment.py', reloading
+2025-11-19 22:04:37,761 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\globals.py', reloading
+2025-11-19 22:04:37,768 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\wrappers.py', reloading
+2025-11-19 22:04:37,784 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\werkzeug\\wrappers\\__init__.py', reloading
+2025-11-19 22:04:37,788 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\werkzeug\\wrappers\\request.py', reloading
+2025-11-19 22:04:37,817 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\werkzeug\\sansio\\request.py', reloading
+2025-11-19 22:04:37,840 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\helpers.py', reloading
+2025-11-19 22:04:37,867 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\werkzeug\\wrappers\\response.py', reloading
+2025-11-19 22:04:37,892 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\werkzeug\\sansio\\response.py', reloading
+2025-11-19 22:04:37,914 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\sessions.py', reloading
+2025-11-19 22:04:37,943 [INFO]  * Restarting with watchdog (windowsapi)
+2025-11-19 22:04:38,476 [INFO]  * Restarting with watchdog (windowsapi)
+2025-11-19 22:04:43,305 [WARNING]  * Debugger is active!
+2025-11-19 22:04:43,314 [INFO]  * Debugger PIN: 597-475-166
+2025-11-19 22:04:43,363 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cloudpathlib\\gs\\gspath.py', reloading
+2025-11-19 22:04:43,365 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cloudpathlib\\http\\httpclient.py', reloading
+2025-11-19 22:04:43,370 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cloudpathlib\\http\\httppath.py', reloading
+2025-11-19 22:04:43,372 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cloudpathlib\\s3\\s3client.py', reloading
+2025-11-19 22:04:43,376 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cloudpathlib\\s3\\s3path.py', reloading
+2025-11-19 22:04:43,378 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\confection\\__init__.py', reloading
+2025-11-19 22:04:43,397 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\confection\\util.py', reloading
+2025-11-19 22:04:43,406 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cymem\\__init__.py', reloading
+2025-11-19 22:04:43,407 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\en_core_web_sm\\__init__.py', reloading
+2025-11-19 22:04:43,440 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\blueprints.py', reloading
+2025-11-19 22:04:43,443 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\sansio\\blueprints.py', reloading
+2025-11-19 22:04:43,452 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\cli.py', reloading
+2025-11-19 22:04:43,474 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\ctx.py', reloading
+2025-11-19 22:04:43,482 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\debughelpers.py', reloading
+2025-11-19 22:04:43,503 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\json\\__init__.py', reloading
+2025-11-19 22:04:43,507 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\logging.py', reloading
+2025-11-19 22:04:43,519 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\signals.py', reloading
+2025-11-19 22:04:43,531 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\testing.py', reloading
+2025-11-19 22:04:43,538 [WARNING]  * Debugger is active!
+2025-11-19 22:04:43,540 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\views.py', reloading
+2025-11-19 22:04:43,548 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\__main__.py', reloading
+2025-11-19 22:04:43,549 [INFO]  * Debugger PIN: 597-475-166
+2025-11-19 22:04:43,550 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\__init__.py', reloading
+2025-11-19 22:04:43,579 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\gitdb\\util.py', reloading
+2025-11-19 22:04:43,586 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\exc.py', reloading
+2025-11-19 22:04:43,591 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\gitdb\\exc.py', reloading
+2025-11-19 22:04:43,592 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\gitdb\\exc.py', reloading
+2025-11-19 22:04:43,603 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\types.py', reloading
+2025-11-19 22:04:43,610 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\compat.py', reloading
+2025-11-19 22:04:43,613 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\config.py', reloading
+2025-11-19 22:04:43,613 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\config.py', reloading
+2025-11-19 22:04:43,619 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\objects\\__init__.py', reloading
+2025-11-19 22:04:43,619 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\objects\\__init__.py', reloading
+2025-11-19 22:04:43,621 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\objects\\blob.py', reloading
+2025-11-19 22:04:43,621 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\objects\\blob.py', reloading
+2025-11-19 22:04:43,624 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\objects\\commit.py', reloading
+2025-11-19 22:04:43,624 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\objects\\commit.py', reloading
+2025-11-19 22:04:43,633 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\objects\\base.py', reloading
+2025-11-19 22:04:43,633 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\objects\\base.py', reloading
+2025-11-19 22:04:43,636 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\objects\\submodule\\__init__.py', reloading
+2025-11-19 22:04:43,639 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\objects\\submodule\\root.py', reloading
+2025-11-19 22:04:43,639 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\objects\\submodule\\root.py', reloading
+2025-11-19 22:04:43,643 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\objects\\submodule\\base.py', reloading
+2025-11-19 22:04:43,651 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\objects\\tag.py', reloading
+2025-11-19 22:04:43,651 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\objects\\tag.py', reloading
+2025-11-19 22:04:43,654 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\objects\\tree.py', reloading
+2025-11-19 22:04:43,654 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\objects\\tree.py', reloading
+2025-11-19 22:04:43,658 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\refs\\__init__.py', reloading
+2025-11-19 22:04:43,658 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\refs\\__init__.py', reloading
+2025-11-19 22:04:43,660 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\refs\\head.py', reloading
+2025-11-19 22:04:43,663 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\refs\\log.py', reloading
+2025-11-19 22:04:43,663 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\refs\\log.py', reloading
+2025-11-19 22:04:43,666 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\refs\\reference.py', reloading
+2025-11-19 22:04:43,668 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\refs\\remote.py', reloading
+2025-11-19 22:04:43,668 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\refs\\remote.py', reloading
+2025-11-19 22:04:43,670 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\refs\\symbolic.py', reloading
+2025-11-19 22:04:43,670 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\refs\\symbolic.py', reloading
+2025-11-19 22:04:43,676 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\refs\\tag.py', reloading
+2025-11-19 22:04:43,676 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\refs\\tag.py', reloading
+2025-11-19 22:04:43,678 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\diff.py', reloading
+2025-11-19 22:04:43,683 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\db.py', reloading
+2025-11-19 22:04:43,683 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\db.py', reloading
+2025-11-19 22:04:43,687 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\gitdb\\db\\__init__.py', reloading
+2025-11-19 22:04:43,688 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\gitdb\\db\\base.py', reloading
+2025-11-19 22:04:43,688 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\gitdb\\db\\base.py', reloading
+2025-11-19 22:04:43,691 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\gitdb\\db\\loose.py', reloading
+2025-11-19 22:04:43,691 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\gitdb\\db\\loose.py', reloading
+2025-11-19 22:04:43,695 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\gitdb\\db\\mem.py', reloading
+2025-11-19 22:04:43,695 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\gitdb\\db\\mem.py', reloading
+2025-11-19 22:04:43,697 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\gitdb\\db\\pack.py', reloading
+2025-11-19 22:04:43,697 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\gitdb\\db\\pack.py', reloading
+2025-11-19 22:04:43,700 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\gitdb\\db\\git.py', reloading
+2025-11-19 22:04:43,700 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\gitdb\\db\\git.py', reloading
+2025-11-19 22:04:43,701 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\gitdb\\db\\ref.py', reloading
+2025-11-19 22:04:43,701 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\gitdb\\db\\ref.py', reloading
+2025-11-19 22:04:43,703 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\cmd.py', reloading
+2025-11-19 22:04:43,703 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\cmd.py', reloading
+2025-11-19 22:04:43,712 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\repo\\__init__.py', reloading
+2025-11-19 22:04:43,713 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\repo\\__init__.py', reloading
+2025-11-19 22:04:43,714 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\repo\\base.py', reloading
+2025-11-19 22:04:43,714 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\repo\\base.py', reloading
+2025-11-19 22:04:43,721 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\remote.py', reloading
+2025-11-19 22:04:43,721 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\remote.py', reloading
+2025-11-19 22:04:43,728 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\util.py', reloading
+2025-11-19 22:04:43,728 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\util.py', reloading
+2025-11-19 22:04:43,739 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\index\\__init__.py', reloading
+2025-11-19 22:04:43,739 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\index\\__init__.py', reloading
+2025-11-19 22:04:43,741 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\index\\typ.py', reloading
+2025-11-19 22:04:43,741 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\index\\typ.py', reloading
+2025-11-19 22:04:43,744 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\index\\base.py', reloading
+2025-11-19 22:04:43,744 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\git\\index\\base.py', reloading
+2025-11-19 22:04:43,754 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\gitdb\\__init__.py', reloading
+2025-11-19 22:04:43,754 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\gitdb\\__init__.py', reloading
+2025-11-19 22:04:43,756 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\idna\\__init__.py', reloading
+2025-11-19 22:04:43,756 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\idna\\__init__.py', reloading
+2025-11-19 22:04:43,758 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\idna\\core.py', reloading
+2025-11-19 22:04:43,758 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\idna\\core.py', reloading
+2025-11-19 22:04:43,764 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\idna\\intranges.py', reloading
+2025-11-19 22:04:43,767 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\idna\\package_data.py', reloading
+2025-11-19 22:04:43,767 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\idna\\package_data.py', reloading
+2025-11-19 22:04:43,768 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\itsdangerous\\__init__.py', reloading
+2025-11-19 22:04:43,768 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\itsdangerous\\__init__.py', reloading
+2025-11-19 22:04:43,771 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\itsdangerous\\encoding.py', reloading
+2025-11-19 22:04:43,773 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\itsdangerous\\encoding.py', reloading
+2025-11-19 22:04:43,776 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\itsdangerous\\exc.py', reloading
+2025-11-19 22:04:43,777 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\itsdangerous\\exc.py', reloading
+2025-11-19 22:04:43,778 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\itsdangerous\\serializer.py', reloading
+2025-11-19 22:04:43,778 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\itsdangerous\\serializer.py', reloading
+2025-11-19 22:04:43,781 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\itsdangerous\\signer.py', reloading
+2025-11-19 22:04:43,781 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\itsdangerous\\signer.py', reloading
+2025-11-19 22:04:43,784 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\itsdangerous\\timed.py', reloading
+2025-11-19 22:04:43,784 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\itsdangerous\\timed.py', reloading
+2025-11-19 22:04:43,786 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\itsdangerous\\url_safe.py', reloading
+2025-11-19 22:04:43,786 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\itsdangerous\\url_safe.py', reloading
+2025-11-19 22:04:43,792 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\jinja2\\bccache.py', reloading
+2025-11-19 22:04:43,807 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\jinja2\\exceptions.py', reloading
+2025-11-19 22:04:43,807 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\jinja2\\exceptions.py', reloading
+2025-11-19 22:04:43,811 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\jinja2\\loaders.py', reloading
+2025-11-19 22:04:43,811 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\jinja2\\loaders.py', reloading
+2025-11-19 22:04:43,816 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\jinja2\\runtime.py', reloading
+2025-11-19 22:04:43,816 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\jinja2\\runtime.py', reloading
+2025-11-19 22:04:43,827 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\jinja2\\utils.py', reloading
+2025-11-19 22:04:43,827 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\jinja2\\utils.py', reloading
+2025-11-19 22:04:43,838 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\joblib\\_cloudpickle_wrapper.py', reloading
+2025-11-19 22:04:43,838 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\joblib\\_cloudpickle_wrapper.py', reloading
+2025-11-19 22:04:43,843 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\joblib\\_parallel_backends.py', reloading
+2025-11-19 22:04:43,843 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\joblib\\_parallel_backends.py', reloading
+2025-11-19 22:04:43,849 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\joblib\\_store_backends.py', reloading
+2025-11-19 22:04:43,849 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\joblib\\_store_backends.py', reloading
+2025-11-19 22:04:43,859 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\joblib\\hashing.py', reloading
+2025-11-19 22:04:43,863 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\joblib\\logger.py', reloading
+2025-11-19 22:04:43,867 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\joblib\\memory.py', reloading
+2025-11-19 22:04:43,867 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\joblib\\memory.py', reloading
+2025-11-19 22:04:43,886 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\joblib\\parallel.py', reloading
+2025-11-19 22:04:43,901 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\jsonschema_specifications\\__init__.py', reloading
+2025-11-19 22:04:43,904 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\markupsafe\\__init__.py', reloading
+2025-11-19 22:04:43,904 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\markupsafe\\__init__.py', reloading
+2025-11-19 22:04:43,911 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\murmurhash\\__init__.py', reloading
+2025-11-19 22:04:43,911 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\narwhals\\__init__.py', reloading
+2025-11-19 22:04:43,911 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\narwhals\\__init__.py', reloading
+2025-11-19 22:04:43,924 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\narwhals\\_utils.py', reloading
+2025-11-19 22:04:43,924 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\narwhals\\_utils.py', reloading
+2025-11-19 22:04:43,954 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\narwhals\\dataframe.py', reloading
+2025-11-19 22:04:43,969 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\narwhals\\dtypes.py', reloading
+2025-11-19 22:04:43,969 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\narwhals\\dtypes.py', reloading
+2025-11-19 22:04:43,977 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\narwhals\\expr.py', reloading
+2025-11-19 22:04:43,986 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\narwhals\\functions.py', reloading
+2025-11-19 22:04:43,986 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\narwhals\\functions.py', reloading
+2025-11-19 22:04:43,995 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\narwhals\\schema.py', reloading
+2025-11-19 22:04:44,000 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\narwhals\\series.py', reloading
+2025-11-19 22:04:44,000 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\narwhals\\series.py', reloading
+2025-11-19 22:04:44,008 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\narwhals\\translate.py', reloading
+2025-11-19 22:04:44,008 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\narwhals\\translate.py', reloading
+2025-11-19 22:04:44,118 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_typing\\_extended_precision.py', reloading
+2025-11-19 22:04:44,118 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_typing\\_extended_precision.py', reloading
+2025-11-19 22:04:44,316 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\packaging\\__init__.py', reloading
+2025-11-19 22:04:44,317 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\packaging\\__init__.py', reloading
+2025-11-19 22:04:44,319 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\PIL\\__init__.py', reloading
+2025-11-19 22:04:44,319 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\PIL\\__init__.py', reloading
+2025-11-19 22:04:44,328 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pip\\__init__.py', reloading
+2025-11-19 22:04:44,331 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pkg_resources\\__init__.py', reloading
+2025-11-19 22:04:44,331 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pkg_resources\\__init__.py', reloading
+2025-11-19 22:04:44,382 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\preshed\\__init__.py', reloading
+2025-11-19 22:04:44,383 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyarrow\\__init__.py', reloading
+2025-11-19 22:04:44,384 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pycparser\\__init__.py', reloading
+2025-11-19 22:04:44,388 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pydantic\\__init__.py', reloading
+2025-11-19 22:04:44,399 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pydantic\\errors.py', reloading
+2025-11-19 22:04:44,405 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pydantic\\main.py', reloading
+2025-11-19 22:04:44,419 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pydantic\\networks.py', reloading
+2025-11-19 22:04:44,428 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pydantic\\types.py', reloading
+2025-11-19 22:04:44,444 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pydantic\\deprecated\\tools.py', reloading
+2025-11-19 22:04:44,447 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pydantic\\version.py', reloading
+2025-11-19 22:04:44,451 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pydantic_core\\core_schema.py', reloading
+2025-11-19 22:04:44,474 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pydantic\\aliases.py', reloading
+2025-11-19 22:04:44,477 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pydantic\\annotated_handlers.py', reloading
+2025-11-19 22:04:44,478 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pydantic\\config.py', reloading
+2025-11-19 22:04:44,483 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pydantic\\fields.py', reloading
+2025-11-19 22:04:44,499 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pydantic\\functional_serializers.py', reloading
+2025-11-19 22:04:44,506 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pydantic\\functional_validators.py', reloading
+2025-11-19 22:04:44,512 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pydantic\\json_schema.py', reloading
+2025-11-19 22:04:44,545 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pydantic\\type_adapter.py', reloading
+2025-11-19 22:04:44,551 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pydantic\\validate_call_decorator.py', reloading
+2025-11-19 22:04:44,553 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pydantic\\warnings.py', reloading
+2025-11-19 22:04:44,556 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pydantic\\deprecated\\class_validators.py', reloading
+2025-11-19 22:04:44,559 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pydantic\\deprecated\\config.py', reloading
+2025-11-19 22:04:44,561 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pydantic\\root_model.py', reloading
+2025-11-19 22:04:44,568 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pydantic_core\\__init__.py', reloading
+2025-11-19 22:04:44,577 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pydeck\\__init__.py', reloading
+2025-11-19 22:04:44,577 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\referencing\\__init__.py', reloading
+2025-11-19 22:04:44,581 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\referencing\\_core.py', reloading
+2025-11-19 22:04:44,591 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy\\cluster\\__init__.py', reloading
+2025-11-19 22:04:44,699 [INFO]  * Restarting with watchdog (windowsapi)
+2025-11-19 22:04:44,943 [INFO]  * Restarting with watchdog (windowsapi)
+2025-11-19 22:04:49,387 [WARNING]  * Debugger is active!
+2025-11-19 22:04:49,398 [INFO]  * Debugger PIN: 597-475-166
+2025-11-19 22:04:49,618 [WARNING]  * Debugger is active!
+2025-11-19 22:04:49,627 [INFO]  * Debugger PIN: 597-475-166
+2025-11-19 22:04:51,237 [INFO] 127.0.0.1 - - [19/Nov/2025 22:04:51] "GET / HTTP/1.1" 200 -
+2025-11-19 22:04:51,283 [INFO] 127.0.0.1 - - [19/Nov/2025 22:04:51] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:04:51,495 [INFO] 127.0.0.1 - - [19/Nov/2025 22:04:51] "GET / HTTP/1.1" 200 -
+2025-11-19 22:04:51,712 [INFO] 127.0.0.1 - - [19/Nov/2025 22:04:51] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:05:03,842 [INFO]  * Detected change in 'C:\\Users\\shant\\Projects\\PhishingDetector\\app.py', reloading
+2025-11-19 22:05:03,842 [INFO]  * Detected change in 'C:\\Users\\shant\\Projects\\PhishingDetector\\app.py', reloading
+2025-11-19 22:05:03,849 [INFO]  * Detected change in 'C:\\Users\\shant\\Projects\\PhishingDetector\\app.py', reloading
+2025-11-19 22:05:03,849 [INFO]  * Detected change in 'C:\\Users\\shant\\Projects\\PhishingDetector\\app.py', reloading
+2025-11-19 22:05:03,851 [INFO]  * Detected change in 'C:\\Users\\shant\\Projects\\PhishingDetector\\app.py', reloading
+2025-11-19 22:05:03,851 [INFO]  * Detected change in 'C:\\Users\\shant\\Projects\\PhishingDetector\\app.py', reloading
+2025-11-19 22:05:04,836 [INFO]  * Restarting with watchdog (windowsapi)
+2025-11-19 22:05:05,038 [INFO]  * Restarting with watchdog (windowsapi)
+2025-11-19 22:05:12,010 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-19 22:05:12,011 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-19 22:05:12,035 [INFO]  * Restarting with watchdog (windowsapi)
+2025-11-19 22:05:16,610 [WARNING]  * Debugger is active!
+2025-11-19 22:05:16,619 [INFO]  * Debugger PIN: 597-475-166
+2025-11-19 22:05:16,679 [INFO] 127.0.0.1 - - [19/Nov/2025 22:05:16] "GET / HTTP/1.1" 200 -
+2025-11-19 22:05:16,715 [INFO] 127.0.0.1 - - [19/Nov/2025 22:05:16] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:05:18,473 [INFO] 127.0.0.1 - - [19/Nov/2025 22:05:18] "GET / HTTP/1.1" 200 -
+2025-11-19 22:05:18,562 [INFO] 127.0.0.1 - - [19/Nov/2025 22:05:18] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:05:32,459 [INFO] 127.0.0.1 - - [19/Nov/2025 22:05:32] "GET /login HTTP/1.1" 200 -
+2025-11-19 22:05:32,517 [INFO] 127.0.0.1 - - [19/Nov/2025 22:05:32] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:05:38,495 [INFO] 127.0.0.1 - - [19/Nov/2025 22:05:38] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+2025-11-19 22:05:38,742 [INFO] 127.0.0.1 - - [19/Nov/2025 22:05:38] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-11-19 22:05:38,753 [INFO] 127.0.0.1 - - [19/Nov/2025 22:05:38] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-11-19 22:05:38,807 [INFO] 127.0.0.1 - - [19/Nov/2025 22:05:38] "GET /login?__debugger__=yes&cmd=resource&f=console.png&s=2u2IGY8xNmuiUl6tMd9e HTTP/1.1" 200 -
+2025-11-19 22:05:38,810 [INFO] 127.0.0.1 - - [19/Nov/2025 22:05:38] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-11-19 22:06:08,843 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-19 22:06:08,843 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-19 22:06:08,871 [INFO]  * Restarting with watchdog (windowsapi)
+2025-11-19 22:06:10,687 [INFO] 127.0.0.1 - - [19/Nov/2025 22:06:10] "GET / HTTP/1.1" 200 -
+2025-11-19 22:06:10,734 [INFO] 127.0.0.1 - - [19/Nov/2025 22:06:10] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:06:13,574 [INFO] 127.0.0.1 - - [19/Nov/2025 22:06:13] "GET /login HTTP/1.1" 200 -
+2025-11-19 22:06:13,614 [WARNING]  * Debugger is active!
+2025-11-19 22:06:13,625 [INFO]  * Debugger PIN: 597-475-166
+2025-11-19 22:06:13,635 [INFO] 127.0.0.1 - - [19/Nov/2025 22:06:13] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:06:15,557 [INFO] 127.0.0.1 - - [19/Nov/2025 22:06:15] "GET / HTTP/1.1" 200 -
+2025-11-19 22:06:15,610 [INFO] 127.0.0.1 - - [19/Nov/2025 22:06:15] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:06:21,297 [INFO] 127.0.0.1 - - [19/Nov/2025 22:06:21] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+2025-11-19 22:06:21,350 [INFO] 127.0.0.1 - - [19/Nov/2025 22:06:21] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-11-19 22:06:21,356 [INFO] 127.0.0.1 - - [19/Nov/2025 22:06:21] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-11-19 22:06:21,726 [INFO] 127.0.0.1 - - [19/Nov/2025 22:06:21] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png&s=2u2IGY8xNmuiUl6tMd9e HTTP/1.1[0m" 304 -
+2025-11-19 22:06:21,727 [INFO] 127.0.0.1 - - [19/Nov/2025 22:06:21] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-11-19 22:06:39,274 [INFO]  * Detected change in 'C:\\Users\\shant\\Projects\\PhishingDetector\\app.py', reloading
+2025-11-19 22:06:39,274 [INFO]  * Detected change in 'C:\\Users\\shant\\Projects\\PhishingDetector\\app.py', reloading
+2025-11-19 22:06:39,281 [INFO]  * Detected change in 'C:\\Users\\shant\\Projects\\PhishingDetector\\app.py', reloading
+2025-11-19 22:06:40,331 [INFO]  * Restarting with watchdog (windowsapi)
+2025-11-19 22:06:40,616 [INFO]  * Restarting with watchdog (windowsapi)
+2025-11-19 22:06:59,440 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-19 22:06:59,440 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-19 22:06:59,462 [INFO]  * Restarting with watchdog (windowsapi)
+2025-11-19 22:07:03,349 [WARNING]  * Debugger is active!
+2025-11-19 22:07:03,356 [INFO]  * Debugger PIN: 597-475-166
+2025-11-19 22:09:40,745 [INFO]  * Detected change in 'C:\\Users\\shant\\Projects\\PhishingDetector\\app.py', reloading
+2025-11-19 22:09:41,671 [INFO]  * Restarting with watchdog (windowsapi)
+2025-11-19 22:09:46,259 [WARNING]  * Debugger is active!
+2025-11-19 22:09:46,267 [INFO]  * Debugger PIN: 597-475-166
+2025-11-19 22:09:58,615 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-19 22:09:58,615 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-19 22:09:58,637 [INFO]  * Restarting with watchdog (windowsapi)
+2025-11-19 22:10:02,414 [WARNING]  * Debugger is active!
+2025-11-19 22:10:02,421 [INFO]  * Debugger PIN: 597-475-166
+2025-11-19 22:10:17,570 [INFO]  * Detected change in 'C:\\Users\\shant\\Projects\\PhishingDetector\\app.py', reloading
+2025-11-19 22:10:17,572 [INFO]  * Detected change in 'C:\\Users\\shant\\Projects\\PhishingDetector\\app.py', reloading
+2025-11-19 22:10:17,572 [INFO]  * Detected change in 'C:\\Users\\shant\\Projects\\PhishingDetector\\app.py', reloading
+2025-11-19 22:10:17,572 [INFO]  * Detected change in 'C:\\Users\\shant\\Projects\\PhishingDetector\\app.py', reloading
+2025-11-19 22:10:17,573 [INFO]  * Detected change in 'C:\\Users\\shant\\Projects\\PhishingDetector\\app.py', reloading
+2025-11-19 22:10:17,573 [INFO]  * Detected change in 'C:\\Users\\shant\\Projects\\PhishingDetector\\app.py', reloading
+2025-11-19 22:10:18,857 [INFO]  * Restarting with watchdog (windowsapi)
+2025-11-19 22:10:18,975 [INFO]  * Restarting with watchdog (windowsapi)
+2025-11-19 22:10:23,091 [WARNING]  * Debugger is active!
+2025-11-19 22:10:23,104 [INFO]  * Debugger PIN: 597-475-166
+2025-11-19 22:10:23,194 [WARNING]  * Debugger is active!
+2025-11-19 22:10:23,202 [INFO]  * Debugger PIN: 597-475-166
+2025-11-19 22:10:32,345 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-19 22:10:32,345 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-19 22:10:32,375 [INFO]  * Restarting with watchdog (windowsapi)
+2025-11-19 22:10:36,139 [WARNING]  * Debugger is active!
+2025-11-19 22:10:36,149 [INFO]  * Debugger PIN: 597-475-166
+2025-11-19 22:12:13,064 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\logging\\__init__.py', reloading
+2025-11-19 22:12:13,065 [INFO]  * Detected change in 'C:\\Users\\shant\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\logging\\__init__.py', reloading
+2025-11-19 22:12:14,056 [INFO]  * Restarting with watchdog (windowsapi)
+2025-11-19 22:12:14,056 [INFO]  * Restarting with watchdog (windowsapi)
+2025-11-19 22:12:14,178 [INFO]  * Restarting with watchdog (windowsapi)
+2025-11-19 22:12:18,450 [WARNING]  * Debugger is active!
+2025-11-19 22:12:18,460 [INFO]  * Debugger PIN: 597-475-166
+2025-11-19 22:12:18,536 [WARNING]  * Debugger is active!
+2025-11-19 22:12:18,548 [INFO]  * Debugger PIN: 597-475-166
+2025-11-19 22:12:18,589 [WARNING]  * Debugger is active!
+2025-11-19 22:12:18,596 [INFO]  * Debugger PIN: 597-475-166
+2025-11-19 22:12:39,056 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-19 22:12:39,056 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-19 22:12:39,079 [INFO]  * Restarting with watchdog (windowsapi)
+2025-11-19 22:12:42,826 [WARNING]  * Debugger is active!
+2025-11-19 22:12:42,835 [INFO]  * Debugger PIN: 597-475-166
+2025-11-19 22:14:19,307 [INFO]  * Detected change in 'C:\\Users\\shant\\Projects\\PhishingDetector\\app.py', reloading
+2025-11-19 22:14:19,308 [INFO]  * Detected change in 'C:\\Users\\shant\\Projects\\PhishingDetector\\app.py', reloading
+2025-11-19 22:14:19,314 [INFO]  * Detected change in 'C:\\Users\\shant\\Projects\\PhishingDetector\\app.py', reloading
+2025-11-19 22:14:19,316 [INFO]  * Detected change in 'C:\\Users\\shant\\Projects\\PhishingDetector\\app.py', reloading
+2025-11-19 22:14:19,316 [INFO]  * Detected change in 'C:\\Users\\shant\\Projects\\PhishingDetector\\app.py', reloading
+2025-11-19 22:14:19,316 [INFO]  * Detected change in 'C:\\Users\\shant\\Projects\\PhishingDetector\\app.py', reloading
+2025-11-19 22:14:19,318 [INFO]  * Detected change in 'C:\\Users\\shant\\Projects\\PhishingDetector\\app.py', reloading
+2025-11-19 22:14:19,318 [INFO]  * Detected change in 'C:\\Users\\shant\\Projects\\PhishingDetector\\app.py', reloading
+2025-11-19 22:14:19,320 [INFO]  * Detected change in 'C:\\Users\\shant\\Projects\\PhishingDetector\\app.py', reloading
+2025-11-19 22:14:19,320 [INFO]  * Detected change in 'C:\\Users\\shant\\Projects\\PhishingDetector\\app.py', reloading
+2025-11-19 22:14:19,320 [INFO]  * Detected change in 'C:\\Users\\shant\\Projects\\PhishingDetector\\app.py', reloading
+2025-11-19 22:14:19,320 [INFO]  * Detected change in 'C:\\Users\\shant\\Projects\\PhishingDetector\\app.py', reloading
+2025-11-19 22:14:20,487 [INFO]  * Restarting with watchdog (windowsapi)
+2025-11-19 22:14:20,528 [INFO]  * Restarting with watchdog (windowsapi)
+2025-11-19 22:14:20,564 [INFO]  * Restarting with watchdog (windowsapi)
+2025-11-19 22:14:20,661 [INFO]  * Restarting with watchdog (windowsapi)
+2025-11-19 22:14:50,653 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-19 22:14:50,653 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-19 22:18:21,204 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2025-11-19 22:18:21,205 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-19 22:18:29,889 [INFO] 127.0.0.1 - - [19/Nov/2025 22:18:29] "GET / HTTP/1.1" 200 -
+2025-11-19 22:18:29,958 [INFO] 127.0.0.1 - - [19/Nov/2025 22:18:29] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:18:33,149 [INFO] 127.0.0.1 - - [19/Nov/2025 22:18:33] "GET /login HTTP/1.1" 200 -
+2025-11-19 22:18:33,206 [INFO] 127.0.0.1 - - [19/Nov/2025 22:18:33] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:18:36,220 [INFO] 127.0.0.1 - - [19/Nov/2025 22:18:36] "POST /login HTTP/1.1" 200 -
+2025-11-19 22:18:36,285 [INFO] 127.0.0.1 - - [19/Nov/2025 22:18:36] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:18:48,820 [INFO] 127.0.0.1 - - [19/Nov/2025 22:18:48] "POST /login HTTP/1.1" 200 -
+2025-11-19 22:18:48,868 [INFO] 127.0.0.1 - - [19/Nov/2025 22:18:48] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:19:10,767 [INFO] 127.0.0.1 - - [19/Nov/2025 22:19:10] "POST /login HTTP/1.1" 200 -
+2025-11-19 22:19:10,813 [INFO] 127.0.0.1 - - [19/Nov/2025 22:19:10] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:19:22,484 [INFO] 127.0.0.1 - - [19/Nov/2025 22:19:22] "POST /login HTTP/1.1" 200 -
+2025-11-19 22:19:22,532 [INFO] 127.0.0.1 - - [19/Nov/2025 22:19:22] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:21:46,666 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2025-11-19 22:21:46,666 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-19 22:21:52,971 [INFO] 127.0.0.1 - - [19/Nov/2025 22:21:52] "GET / HTTP/1.1" 200 -
+2025-11-19 22:21:53,054 [INFO] 127.0.0.1 - - [19/Nov/2025 22:21:53] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:21:55,325 [INFO] 127.0.0.1 - - [19/Nov/2025 22:21:55] "GET /login HTTP/1.1" 200 -
+2025-11-19 22:21:55,376 [INFO] 127.0.0.1 - - [19/Nov/2025 22:21:55] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:21:57,838 [INFO] 127.0.0.1 - - [19/Nov/2025 22:21:57] "POST /login HTTP/1.1" 200 -
+2025-11-19 22:21:57,881 [INFO] 127.0.0.1 - - [19/Nov/2025 22:21:57] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:22:15,809 [INFO] 127.0.0.1 - - [19/Nov/2025 22:22:15] "POST /login HTTP/1.1" 200 -
+2025-11-19 22:22:15,865 [INFO] 127.0.0.1 - - [19/Nov/2025 22:22:15] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:22:17,720 [INFO] 127.0.0.1 - - [19/Nov/2025 22:22:17] "POST /login HTTP/1.1" 200 -
+2025-11-19 22:22:17,778 [INFO] 127.0.0.1 - - [19/Nov/2025 22:22:17] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:26:51,840 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2025-11-19 22:26:51,840 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-19 22:28:19,163 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-19 22:28:19,163 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-19 22:28:35,793 [INFO] 127.0.0.1 - - [19/Nov/2025 22:28:35] "GET / HTTP/1.1" 200 -
+2025-11-19 22:28:35,847 [INFO] 127.0.0.1 - - [19/Nov/2025 22:28:35] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:28:37,982 [INFO] 127.0.0.1 - - [19/Nov/2025 22:28:37] "GET /login HTTP/1.1" 200 -
+2025-11-19 22:28:38,031 [INFO] 127.0.0.1 - - [19/Nov/2025 22:28:38] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:28:40,884 [INFO] 127.0.0.1 - - [19/Nov/2025 22:28:40] "POST /login HTTP/1.1" 200 -
+2025-11-19 22:28:40,943 [INFO] 127.0.0.1 - - [19/Nov/2025 22:28:40] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:29:00,521 [INFO] 127.0.0.1 - - [19/Nov/2025 22:29:00] "POST /login HTTP/1.1" 200 -
+2025-11-19 22:29:00,584 [INFO] 127.0.0.1 - - [19/Nov/2025 22:29:00] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:29:36,487 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-19 22:29:36,487 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-19 22:29:41,322 [INFO] 127.0.0.1 - - [19/Nov/2025 22:29:41] "GET / HTTP/1.1" 200 -
+2025-11-19 22:29:41,390 [INFO] 127.0.0.1 - - [19/Nov/2025 22:29:41] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:29:46,988 [INFO] 127.0.0.1 - - [19/Nov/2025 22:29:46] "GET /login HTTP/1.1" 200 -
+2025-11-19 22:29:47,047 [INFO] 127.0.0.1 - - [19/Nov/2025 22:29:47] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:29:49,029 [INFO] 127.0.0.1 - - [19/Nov/2025 22:29:49] "POST /login HTTP/1.1" 200 -
+2025-11-19 22:29:49,070 [INFO] 127.0.0.1 - - [19/Nov/2025 22:29:49] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:34:01,385 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-19 22:34:01,385 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-19 22:34:06,092 [INFO] 127.0.0.1 - - [19/Nov/2025 22:34:06] "GET / HTTP/1.1" 200 -
+2025-11-19 22:34:06,139 [INFO] 127.0.0.1 - - [19/Nov/2025 22:34:06] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:34:08,482 [INFO] 127.0.0.1 - - [19/Nov/2025 22:34:08] "GET /login HTTP/1.1" 200 -
+2025-11-19 22:34:08,541 [INFO] 127.0.0.1 - - [19/Nov/2025 22:34:08] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:34:11,989 [INFO] 127.0.0.1 - - [19/Nov/2025 22:34:11] "POST /login HTTP/1.1" 200 -
+2025-11-19 22:34:12,030 [INFO] 127.0.0.1 - - [19/Nov/2025 22:34:12] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:34:36,322 [INFO] 127.0.0.1 - - [19/Nov/2025 22:34:36] "POST /login HTTP/1.1" 200 -
+2025-11-19 22:34:36,381 [INFO] 127.0.0.1 - - [19/Nov/2025 22:34:36] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:34:48,041 [INFO] 127.0.0.1 - - [19/Nov/2025 22:34:48] "POST /login HTTP/1.1" 200 -
+2025-11-19 22:34:48,114 [INFO] 127.0.0.1 - - [19/Nov/2025 22:34:48] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:34:48,699 [INFO] 127.0.0.1 - - [19/Nov/2025 22:34:48] "POST /login HTTP/1.1" 200 -
+2025-11-19 22:34:48,750 [INFO] 127.0.0.1 - - [19/Nov/2025 22:34:48] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:34:50,567 [INFO] 127.0.0.1 - - [19/Nov/2025 22:34:50] "POST /login HTTP/1.1" 200 -
+2025-11-19 22:34:50,627 [INFO] 127.0.0.1 - - [19/Nov/2025 22:34:50] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 22:34:51,111 [INFO] 127.0.0.1 - - [19/Nov/2025 22:34:51] "POST /login HTTP/1.1" 200 -
+2025-11-19 22:34:51,166 [INFO] 127.0.0.1 - - [19/Nov/2025 22:34:51] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 23:02:39,516 [INFO] 127.0.0.1 - - [19/Nov/2025 23:02:39] "POST /login HTTP/1.1" 200 -
+2025-11-19 23:02:39,581 [INFO] 127.0.0.1 - - [19/Nov/2025 23:02:39] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 23:02:44,367 [INFO] 127.0.0.1 - - [19/Nov/2025 23:02:44] "POST /login HTTP/1.1" 200 -
+2025-11-19 23:02:44,416 [INFO] 127.0.0.1 - - [19/Nov/2025 23:02:44] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 23:07:12,431 [INFO] 127.0.0.1 - - [19/Nov/2025 23:07:12] "GET / HTTP/1.1" 200 -
+2025-11-19 23:07:12,484 [INFO] 127.0.0.1 - - [19/Nov/2025 23:07:12] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 23:07:16,624 [INFO] 127.0.0.1 - - [19/Nov/2025 23:07:16] "GET /login HTTP/1.1" 200 -
+2025-11-19 23:07:16,676 [INFO] 127.0.0.1 - - [19/Nov/2025 23:07:16] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 23:07:18,593 [INFO] 127.0.0.1 - - [19/Nov/2025 23:07:18] "POST /login HTTP/1.1" 200 -
+2025-11-19 23:07:18,664 [INFO] 127.0.0.1 - - [19/Nov/2025 23:07:18] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 23:07:39,125 [INFO] 127.0.0.1 - - [19/Nov/2025 23:07:39] "POST /login HTTP/1.1" 200 -
+2025-11-19 23:07:39,174 [INFO] 127.0.0.1 - - [19/Nov/2025 23:07:39] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 23:23:36,550 [INFO] 127.0.0.1 - - [19/Nov/2025 23:23:36] "GET / HTTP/1.1" 200 -
+2025-11-19 23:23:36,755 [INFO] 127.0.0.1 - - [19/Nov/2025 23:23:36] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 23:23:39,237 [INFO] 127.0.0.1 - - [19/Nov/2025 23:23:39] "GET /login HTTP/1.1" 200 -
+2025-11-19 23:23:39,295 [INFO] 127.0.0.1 - - [19/Nov/2025 23:23:39] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 23:23:40,912 [INFO] 127.0.0.1 - - [19/Nov/2025 23:23:40] "POST /login HTTP/1.1" 200 -
+2025-11-19 23:23:41,165 [INFO] 127.0.0.1 - - [19/Nov/2025 23:23:41] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 23:24:09,161 [INFO] User logged in: admin
+2025-11-19 23:24:09,162 [INFO] 127.0.0.1 - - [19/Nov/2025 23:24:09] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-19 23:24:09,176 [INFO] 127.0.0.1 - - [19/Nov/2025 23:24:09] "GET /dashboard HTTP/1.1" 200 -
+2025-11-19 23:24:09,223 [INFO] 127.0.0.1 - - [19/Nov/2025 23:24:09] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 23:24:24,539 [INFO] User admin checked URL: http://login.bank.com-secure.net/ -> Phishing (ML Model Prediction)
+2025-11-19 23:24:24,548 [INFO] 127.0.0.1 - - [19/Nov/2025 23:24:24] "POST /dashboard HTTP/1.1" 200 -
+2025-11-19 23:24:24,592 [INFO] 127.0.0.1 - - [19/Nov/2025 23:24:24] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 23:24:37,563 [INFO] 127.0.0.1 - - [19/Nov/2025 23:24:37] "GET /dashboard HTTP/1.1" 200 -
+2025-11-19 23:24:37,634 [INFO] 127.0.0.1 - - [19/Nov/2025 23:24:37] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 23:27:41,057 [INFO] User admin checked URL: http://login.bank.com-secure.net/ -> Phishing (ML Model Prediction)
+2025-11-19 23:27:41,059 [INFO] 127.0.0.1 - - [19/Nov/2025 23:27:41] "POST /dashboard HTTP/1.1" 200 -
+2025-11-19 23:27:41,112 [INFO] 127.0.0.1 - - [19/Nov/2025 23:27:41] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 23:27:43,543 [INFO] 127.0.0.1 - - [19/Nov/2025 23:27:43] "GET /dashboard HTTP/1.1" 200 -
+2025-11-19 23:27:43,590 [INFO] 127.0.0.1 - - [19/Nov/2025 23:27:43] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 23:27:58,322 [INFO] User admin checked URL: www.youtube.com -> Legitimate (ML Model Prediction)
+2025-11-19 23:27:58,323 [INFO] 127.0.0.1 - - [19/Nov/2025 23:27:58] "POST /dashboard HTTP/1.1" 200 -
+2025-11-19 23:27:58,368 [INFO] 127.0.0.1 - - [19/Nov/2025 23:27:58] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 23:54:16,453 [INFO] 127.0.0.1 - - [19/Nov/2025 23:54:16] "GET / HTTP/1.1" 200 -
+2025-11-19 23:54:16,495 [INFO] 127.0.0.1 - - [19/Nov/2025 23:54:16] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 23:54:17,029 [INFO] 127.0.0.1 - - [19/Nov/2025 23:54:17] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-19 23:54:26,989 [INFO] 127.0.0.1 - - [19/Nov/2025 23:54:26] "GET /login HTTP/1.1" 200 -
+2025-11-19 23:54:27,063 [INFO] 127.0.0.1 - - [19/Nov/2025 23:54:27] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 23:54:29,406 [INFO] User logged in: admin
+2025-11-19 23:54:29,408 [INFO] 127.0.0.1 - - [19/Nov/2025 23:54:29] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-19 23:54:29,446 [INFO] 127.0.0.1 - - [19/Nov/2025 23:54:29] "GET /dashboard HTTP/1.1" 200 -
+2025-11-19 23:54:29,495 [INFO] 127.0.0.1 - - [19/Nov/2025 23:54:29] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 23:54:37,254 [INFO] User admin checked URL: http://login.bank.com-secure.net/ -> Phishing (ML Model Prediction)
+2025-11-19 23:54:37,265 [INFO] 127.0.0.1 - - [19/Nov/2025 23:54:37] "POST /dashboard HTTP/1.1" 200 -
+2025-11-19 23:54:37,305 [INFO] 127.0.0.1 - - [19/Nov/2025 23:54:37] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 23:54:56,716 [INFO] 127.0.0.1 - - [19/Nov/2025 23:54:56] "GET / HTTP/1.1" 200 -
+2025-11-19 23:54:56,770 [INFO] 127.0.0.1 - - [19/Nov/2025 23:54:56] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 23:55:08,400 [INFO] 127.0.0.1 - - [19/Nov/2025 23:55:08] "GET /dashboard HTTP/1.1" 200 -
+2025-11-19 23:55:08,461 [INFO] 127.0.0.1 - - [19/Nov/2025 23:55:08] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 23:55:12,911 [INFO] User admin checked URL: http://login.bank.com-secure.net/ -> Phishing (ML Model Prediction)
+2025-11-19 23:55:12,913 [INFO] 127.0.0.1 - - [19/Nov/2025 23:55:12] "POST /dashboard HTTP/1.1" 200 -
+2025-11-19 23:55:12,953 [INFO] 127.0.0.1 - - [19/Nov/2025 23:55:12] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 23:55:17,281 [INFO] User logged out: admin
+2025-11-19 23:55:17,281 [INFO] 127.0.0.1 - - [19/Nov/2025 23:55:17] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-19 23:55:17,305 [INFO] 127.0.0.1 - - [19/Nov/2025 23:55:17] "GET / HTTP/1.1" 200 -
+2025-11-19 23:55:17,354 [INFO] 127.0.0.1 - - [19/Nov/2025 23:55:17] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 23:55:21,327 [INFO] 127.0.0.1 - - [19/Nov/2025 23:55:21] "GET /login HTTP/1.1" 200 -
+2025-11-19 23:55:21,395 [INFO] 127.0.0.1 - - [19/Nov/2025 23:55:21] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 23:55:23,837 [INFO] User logged in: admin
+2025-11-19 23:55:23,838 [INFO] 127.0.0.1 - - [19/Nov/2025 23:55:23] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-19 23:55:23,849 [INFO] 127.0.0.1 - - [19/Nov/2025 23:55:23] "GET /dashboard HTTP/1.1" 200 -
+2025-11-19 23:55:23,896 [INFO] 127.0.0.1 - - [19/Nov/2025 23:55:23] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-19 23:55:37,397 [INFO] User admin checked URL: www.youtube.com -> Legitimate (ML Model Prediction)
+2025-11-19 23:55:37,398 [INFO] 127.0.0.1 - - [19/Nov/2025 23:55:37] "POST /dashboard HTTP/1.1" 200 -
+2025-11-19 23:55:37,442 [INFO] 127.0.0.1 - - [19/Nov/2025 23:55:37] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-20 00:02:32,803 [INFO] 127.0.0.1 - - [20/Nov/2025 00:02:32] "GET / HTTP/1.1" 200 -
+2025-11-20 00:02:32,847 [INFO] 127.0.0.1 - - [20/Nov/2025 00:02:32] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-20 00:02:42,615 [INFO] User logged out: admin
+2025-11-20 00:02:42,617 [INFO] 127.0.0.1 - - [20/Nov/2025 00:02:42] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-20 00:02:42,634 [INFO] 127.0.0.1 - - [20/Nov/2025 00:02:42] "GET / HTTP/1.1" 200 -
+2025-11-20 00:02:42,704 [INFO] 127.0.0.1 - - [20/Nov/2025 00:02:42] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-20 00:02:44,661 [INFO] 127.0.0.1 - - [20/Nov/2025 00:02:44] "GET /login HTTP/1.1" 200 -
+2025-11-20 00:02:44,707 [INFO] 127.0.0.1 - - [20/Nov/2025 00:02:44] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-20 00:02:47,082 [INFO] User logged in: admin
+2025-11-20 00:02:47,083 [INFO] 127.0.0.1 - - [20/Nov/2025 00:02:47] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-20 00:02:47,091 [INFO] 127.0.0.1 - - [20/Nov/2025 00:02:47] "GET /dashboard HTTP/1.1" 200 -
+2025-11-20 00:02:47,141 [INFO] 127.0.0.1 - - [20/Nov/2025 00:02:47] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-20 00:03:24,820 [INFO] 127.0.0.1 - - [20/Nov/2025 00:03:24] "GET / HTTP/1.1" 200 -
+2025-11-20 00:03:24,862 [INFO] 127.0.0.1 - - [20/Nov/2025 00:03:24] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-20 00:03:31,235 [INFO] User logged out: admin
+2025-11-20 00:03:31,236 [INFO] 127.0.0.1 - - [20/Nov/2025 00:03:31] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-20 00:03:31,252 [INFO] 127.0.0.1 - - [20/Nov/2025 00:03:31] "GET / HTTP/1.1" 200 -
+2025-11-20 00:03:31,307 [INFO] 127.0.0.1 - - [20/Nov/2025 00:03:31] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-20 00:04:15,595 [INFO] 127.0.0.1 - - [20/Nov/2025 00:04:15] "GET / HTTP/1.1" 200 -
+2025-11-20 00:04:15,652 [INFO] 127.0.0.1 - - [20/Nov/2025 00:04:15] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-20 00:04:15,997 [INFO] 127.0.0.1 - - [20/Nov/2025 00:04:15] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-20 00:04:43,951 [INFO] 127.0.0.1 - - [20/Nov/2025 00:04:43] "GET / HTTP/1.1" 200 -
+2025-11-20 00:04:44,003 [INFO] 127.0.0.1 - - [20/Nov/2025 00:04:44] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-20 00:06:56,023 [INFO] 127.0.0.1 - - [20/Nov/2025 00:06:56] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-20 00:06:56,039 [INFO] 127.0.0.1 - - [20/Nov/2025 00:06:56] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-11-20 00:09:59,482 [INFO] 127.0.0.1 - - [20/Nov/2025 00:09:59] "GET / HTTP/1.1" 200 -
+2025-11-20 00:09:59,536 [INFO] 127.0.0.1 - - [20/Nov/2025 00:09:59] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-20 00:13:34,098 [INFO] 127.0.0.1 - - [20/Nov/2025 00:13:34] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-11-20 00:17:03,515 [INFO] 127.0.0.1 - - [20/Nov/2025 00:17:03] "GET / HTTP/1.1" 200 -
+2025-11-20 00:17:03,559 [INFO] 127.0.0.1 - - [20/Nov/2025 00:17:03] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-20 00:17:09,429 [INFO] 127.0.0.1 - - [20/Nov/2025 00:17:09] "GET / HTTP/1.1" 200 -
+2025-11-20 00:17:09,495 [INFO] 127.0.0.1 - - [20/Nov/2025 00:17:09] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-20 00:17:09,800 [INFO] 127.0.0.1 - - [20/Nov/2025 00:17:09] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-20 00:23:06,602 [INFO] 127.0.0.1 - - [20/Nov/2025 00:23:06] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-11-20 00:23:06,973 [INFO] 127.0.0.1 - - [20/Nov/2025 00:23:06] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-11-20 00:23:06,985 [INFO] 127.0.0.1 - - [20/Nov/2025 00:23:06] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-11-20 00:23:07,419 [INFO] 127.0.0.1 - - [20/Nov/2025 00:23:07] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-11-20 00:23:07,434 [INFO] 127.0.0.1 - - [20/Nov/2025 00:23:07] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=2tNyfibddQwahXYYT4tZ HTTP/1.1" 200 -
+2025-11-20 00:23:07,461 [INFO] 127.0.0.1 - - [20/Nov/2025 00:23:07] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-11-20 00:24:55,286 [INFO] 127.0.0.1 - - [20/Nov/2025 00:24:55] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-11-20 00:24:55,337 [INFO] 127.0.0.1 - - [20/Nov/2025 00:24:55] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-11-20 00:24:55,344 [INFO] 127.0.0.1 - - [20/Nov/2025 00:24:55] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-11-20 00:24:55,818 [INFO] 127.0.0.1 - - [20/Nov/2025 00:24:55] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png&s=2tNyfibddQwahXYYT4tZ HTTP/1.1[0m" 304 -
+2025-11-20 00:24:55,822 [INFO] 127.0.0.1 - - [20/Nov/2025 00:24:55] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-11-20 00:25:59,673 [INFO] 127.0.0.1 - - [20/Nov/2025 00:25:59] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-11-20 00:25:59,720 [INFO] 127.0.0.1 - - [20/Nov/2025 00:25:59] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-11-20 00:25:59,741 [INFO] 127.0.0.1 - - [20/Nov/2025 00:25:59] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-11-20 00:26:00,248 [INFO] 127.0.0.1 - - [20/Nov/2025 00:26:00] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png&s=2tNyfibddQwahXYYT4tZ HTTP/1.1[0m" 304 -
+2025-11-20 00:26:00,252 [INFO] 127.0.0.1 - - [20/Nov/2025 00:26:00] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-11-20 00:27:16,757 [INFO] 127.0.0.1 - - [20/Nov/2025 00:27:16] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-11-20 00:27:16,806 [INFO] 127.0.0.1 - - [20/Nov/2025 00:27:16] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-11-20 00:27:16,822 [INFO] 127.0.0.1 - - [20/Nov/2025 00:27:16] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-11-20 00:27:17,325 [INFO] 127.0.0.1 - - [20/Nov/2025 00:27:17] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png&s=2tNyfibddQwahXYYT4tZ HTTP/1.1[0m" 304 -
+2025-11-20 00:27:17,330 [INFO] 127.0.0.1 - - [20/Nov/2025 00:27:17] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-11-20 00:28:47,599 [INFO] 127.0.0.1 - - [20/Nov/2025 00:28:47] "GET / HTTP/1.1" 200 -
+2025-11-20 00:28:47,639 [INFO] 127.0.0.1 - - [20/Nov/2025 00:28:47] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-20 00:28:49,966 [INFO] 127.0.0.1 - - [20/Nov/2025 00:28:49] "GET /login HTTP/1.1" 200 -
+2025-11-20 00:28:50,023 [INFO] 127.0.0.1 - - [20/Nov/2025 00:28:50] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-20 00:28:52,275 [INFO] User logged in: admin
+2025-11-20 00:28:52,275 [INFO] 127.0.0.1 - - [20/Nov/2025 00:28:52] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-20 00:28:52,290 [INFO] 127.0.0.1 - - [20/Nov/2025 00:28:52] "GET /dashboard HTTP/1.1" 200 -
+2025-11-20 00:28:52,349 [INFO] 127.0.0.1 - - [20/Nov/2025 00:28:52] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-20 00:29:05,453 [INFO] User admin checked URL: www.google.com -> Legitimate (ML Model Prediction)
+2025-11-20 00:29:05,455 [INFO] 127.0.0.1 - - [20/Nov/2025 00:29:05] "POST /dashboard HTTP/1.1" 200 -
+2025-11-20 00:29:05,501 [INFO] 127.0.0.1 - - [20/Nov/2025 00:29:05] "[33mGET /static/style.css HTTP/1.1[0m" 404 -
+2025-11-20 00:31:47,451 [INFO] 127.0.0.1 - - [20/Nov/2025 00:31:47] "GET / HTTP/1.1" 200 -
+2025-11-20 00:31:47,551 [INFO] 127.0.0.1 - - [20/Nov/2025 00:31:47] "[33mGET /static/style2.css HTTP/1.1[0m" 404 -
+2025-11-20 00:31:52,725 [INFO] 127.0.0.1 - - [20/Nov/2025 00:31:52] "GET /login HTTP/1.1" 200 -
+2025-11-20 00:31:52,776 [INFO] 127.0.0.1 - - [20/Nov/2025 00:31:52] "[33mGET /static/style2.css HTTP/1.1[0m" 404 -
+2025-11-20 00:31:55,840 [INFO] User logged in: admin
+2025-11-20 00:31:55,841 [INFO] 127.0.0.1 - - [20/Nov/2025 00:31:55] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-20 00:31:55,852 [INFO] 127.0.0.1 - - [20/Nov/2025 00:31:55] "GET /dashboard HTTP/1.1" 200 -
+2025-11-20 00:31:55,901 [INFO] 127.0.0.1 - - [20/Nov/2025 00:31:55] "[33mGET /static/style2.css HTTP/1.1[0m" 404 -
+2025-11-20 00:32:11,292 [INFO] 127.0.0.1 - - [20/Nov/2025 00:32:11] "GET /dashboard HTTP/1.1" 200 -
+2025-11-20 00:32:11,351 [INFO] 127.0.0.1 - - [20/Nov/2025 00:32:11] "[33mGET /static/style2.css HTTP/1.1[0m" 404 -
+2025-11-20 00:32:11,696 [INFO] 127.0.0.1 - - [20/Nov/2025 00:32:11] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-20 00:32:14,248 [INFO] 127.0.0.1 - - [20/Nov/2025 00:32:14] "GET /dashboard HTTP/1.1" 200 -
+2025-11-20 00:32:14,316 [INFO] 127.0.0.1 - - [20/Nov/2025 00:32:14] "[33mGET /static/style2.css HTTP/1.1[0m" 404 -
+2025-11-20 00:32:14,585 [INFO] 127.0.0.1 - - [20/Nov/2025 00:32:14] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-20 00:32:48,723 [INFO] 127.0.0.1 - - [20/Nov/2025 00:32:48] "[33mGET /static/style2.css HTTP/1.1[0m" 404 -
+2025-11-20 00:32:48,753 [INFO] 127.0.0.1 - - [20/Nov/2025 00:32:48] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-11-20 00:33:13,740 [INFO] 127.0.0.1 - - [20/Nov/2025 00:33:13] "GET /dashboard HTTP/1.1" 200 -
+2025-11-20 00:33:13,789 [INFO] 127.0.0.1 - - [20/Nov/2025 00:33:13] "[33mGET /static/style2.css HTTP/1.1[0m" 404 -
+2025-11-20 00:33:13,862 [INFO] 127.0.0.1 - - [20/Nov/2025 00:33:13] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-11-20 00:38:35,857 [INFO] 127.0.0.1 - - [20/Nov/2025 00:38:35] "GET / HTTP/1.1" 200 -
+2025-11-20 00:38:35,927 [INFO] 127.0.0.1 - - [20/Nov/2025 00:38:35] "GET /static/style2.css HTTP/1.1" 200 -
+2025-11-20 00:38:41,494 [INFO] 127.0.0.1 - - [20/Nov/2025 00:38:41] "GET /login HTTP/1.1" 200 -
+2025-11-20 00:38:41,560 [INFO] 127.0.0.1 - - [20/Nov/2025 00:38:41] "[36mGET /static/style2.css HTTP/1.1[0m" 304 -
+2025-11-20 00:38:43,916 [INFO] User logged in: admin
+2025-11-20 00:38:43,917 [INFO] 127.0.0.1 - - [20/Nov/2025 00:38:43] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-20 00:38:43,929 [INFO] 127.0.0.1 - - [20/Nov/2025 00:38:43] "GET /dashboard HTTP/1.1" 200 -
+2025-11-20 00:38:43,988 [INFO] 127.0.0.1 - - [20/Nov/2025 00:38:43] "[36mGET /static/style2.css HTTP/1.1[0m" 304 -
+2025-11-20 00:38:48,684 [INFO] User admin checked URL: http://login.bank.com-secure.net/ -> Phishing (ML Model Prediction)
+2025-11-20 00:38:48,686 [INFO] 127.0.0.1 - - [20/Nov/2025 00:38:48] "POST /dashboard HTTP/1.1" 200 -
+2025-11-20 00:38:48,732 [INFO] 127.0.0.1 - - [20/Nov/2025 00:38:48] "[36mGET /static/style2.css HTTP/1.1[0m" 304 -
+2025-11-20 00:39:00,388 [INFO] 127.0.0.1 - - [20/Nov/2025 00:39:00] "GET / HTTP/1.1" 200 -
+2025-11-20 00:39:00,446 [INFO] 127.0.0.1 - - [20/Nov/2025 00:39:00] "[36mGET /static/style2.css HTTP/1.1[0m" 304 -
+2025-11-20 00:39:01,477 [INFO] 127.0.0.1 - - [20/Nov/2025 00:39:01] "GET /dashboard HTTP/1.1" 200 -
+2025-11-20 00:39:01,543 [INFO] 127.0.0.1 - - [20/Nov/2025 00:39:01] "[36mGET /static/style2.css HTTP/1.1[0m" 304 -
+2025-11-20 00:39:03,641 [INFO] 127.0.0.1 - - [20/Nov/2025 00:39:03] "GET /history HTTP/1.1" 200 -
+2025-11-20 00:39:03,685 [INFO] 127.0.0.1 - - [20/Nov/2025 00:39:03] "[36mGET /static/style2.css HTTP/1.1[0m" 304 -
+2025-11-20 00:39:07,464 [INFO] User logged out: admin
+2025-11-20 00:39:07,465 [INFO] 127.0.0.1 - - [20/Nov/2025 00:39:07] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-20 00:39:07,479 [INFO] 127.0.0.1 - - [20/Nov/2025 00:39:07] "GET / HTTP/1.1" 200 -
+2025-11-20 00:39:07,537 [INFO] 127.0.0.1 - - [20/Nov/2025 00:39:07] "[36mGET /static/style2.css HTTP/1.1[0m" 304 -
+2025-11-20 00:42:50,391 [INFO] 127.0.0.1 - - [20/Nov/2025 00:42:50] "GET / HTTP/1.1" 200 -
+2025-11-20 00:42:50,479 [INFO] 127.0.0.1 - - [20/Nov/2025 00:42:50] "GET /static/style2.css HTTP/1.1" 200 -
+2025-11-20 00:43:06,673 [INFO] 127.0.0.1 - - [20/Nov/2025 00:43:06] "GET /login HTTP/1.1" 200 -
+2025-11-20 00:43:06,742 [INFO] 127.0.0.1 - - [20/Nov/2025 00:43:06] "[36mGET /static/style2.css HTTP/1.1[0m" 304 -
+2025-11-20 00:43:10,605 [INFO] User logged in: admin
+2025-11-20 00:43:10,608 [INFO] 127.0.0.1 - - [20/Nov/2025 00:43:10] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-20 00:43:10,618 [INFO] 127.0.0.1 - - [20/Nov/2025 00:43:10] "GET /dashboard HTTP/1.1" 200 -
+2025-11-20 00:43:10,674 [INFO] 127.0.0.1 - - [20/Nov/2025 00:43:10] "[36mGET /static/style2.css HTTP/1.1[0m" 304 -
+2025-11-20 00:43:14,807 [INFO] User admin checked URL: www.google.com -> Legitimate (ML Model Prediction)
+2025-11-20 00:43:14,808 [INFO] 127.0.0.1 - - [20/Nov/2025 00:43:14] "POST /dashboard HTTP/1.1" 200 -
+2025-11-20 00:43:14,863 [INFO] 127.0.0.1 - - [20/Nov/2025 00:43:14] "[36mGET /static/style2.css HTTP/1.1[0m" 304 -
+2025-11-20 00:43:45,240 [INFO] User logged out: admin
+2025-11-20 00:43:45,240 [INFO] 127.0.0.1 - - [20/Nov/2025 00:43:45] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-20 00:43:45,256 [INFO] 127.0.0.1 - - [20/Nov/2025 00:43:45] "GET / HTTP/1.1" 200 -
+2025-11-20 00:43:45,305 [INFO] 127.0.0.1 - - [20/Nov/2025 00:43:45] "[36mGET /static/style2.css HTTP/1.1[0m" 304 -
+2025-11-20 00:46:40,907 [INFO] 127.0.0.1 - - [20/Nov/2025 00:46:40] "GET / HTTP/1.1" 200 -
+2025-11-20 00:46:40,961 [INFO] 127.0.0.1 - - [20/Nov/2025 00:46:40] "GET /static/style2.css HTTP/1.1" 200 -
+2025-11-20 00:46:44,518 [INFO] 127.0.0.1 - - [20/Nov/2025 00:46:44] "GET /login HTTP/1.1" 200 -
+2025-11-20 00:46:44,569 [INFO] 127.0.0.1 - - [20/Nov/2025 00:46:44] "[36mGET /static/style2.css HTTP/1.1[0m" 304 -
+2025-11-20 00:46:48,700 [INFO] User logged in: admin
+2025-11-20 00:46:48,700 [INFO] 127.0.0.1 - - [20/Nov/2025 00:46:48] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-20 00:46:48,712 [INFO] 127.0.0.1 - - [20/Nov/2025 00:46:48] "GET /dashboard HTTP/1.1" 200 -
+2025-11-20 00:46:48,768 [INFO] 127.0.0.1 - - [20/Nov/2025 00:46:48] "[36mGET /static/style2.css HTTP/1.1[0m" 304 -
+2025-11-20 00:46:52,789 [INFO] User admin checked URL: http://login.bank.com-secure.net/ -> Phishing (ML Model Prediction)
+2025-11-20 00:46:52,791 [INFO] 127.0.0.1 - - [20/Nov/2025 00:46:52] "POST /dashboard HTTP/1.1" 200 -
+2025-11-20 00:46:52,836 [INFO] 127.0.0.1 - - [20/Nov/2025 00:46:52] "[36mGET /static/style2.css HTTP/1.1[0m" 304 -
+2025-11-20 00:52:04,986 [INFO] 127.0.0.1 - - [20/Nov/2025 00:52:04] "GET / HTTP/1.1" 200 -
+2025-11-20 00:52:05,048 [INFO] 127.0.0.1 - - [20/Nov/2025 00:52:05] "GET /static/style2.css HTTP/1.1" 200 -
+2025-11-20 00:52:07,787 [INFO] 127.0.0.1 - - [20/Nov/2025 00:52:07] "GET /login HTTP/1.1" 200 -
+2025-11-20 00:52:07,850 [INFO] 127.0.0.1 - - [20/Nov/2025 00:52:07] "[36mGET /static/style2.css HTTP/1.1[0m" 304 -
+2025-11-20 00:52:10,272 [INFO] User logged in: admin
+2025-11-20 00:52:10,274 [INFO] 127.0.0.1 - - [20/Nov/2025 00:52:10] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-20 00:52:10,285 [INFO] 127.0.0.1 - - [20/Nov/2025 00:52:10] "GET /dashboard HTTP/1.1" 200 -
+2025-11-20 00:52:10,346 [INFO] 127.0.0.1 - - [20/Nov/2025 00:52:10] "[36mGET /static/style2.css HTTP/1.1[0m" 304 -
+2025-11-20 00:52:17,714 [INFO] User admin checked URL: http://login.bank.com-secure.net/ -> Phishing (ML Model Prediction)
+2025-11-20 00:52:17,715 [INFO] 127.0.0.1 - - [20/Nov/2025 00:52:17] "POST /dashboard HTTP/1.1" 200 -
+2025-11-20 00:52:17,758 [INFO] 127.0.0.1 - - [20/Nov/2025 00:52:17] "[36mGET /static/style2.css HTTP/1.1[0m" 304 -
+2025-11-20 00:54:19,699 [INFO] 127.0.0.1 - - [20/Nov/2025 00:54:19] "GET / HTTP/1.1" 200 -
+2025-11-20 00:54:19,750 [INFO] 127.0.0.1 - - [20/Nov/2025 00:54:19] "[36mGET /static/style2.css HTTP/1.1[0m" 304 -
+2025-11-20 00:54:22,428 [INFO] 127.0.0.1 - - [20/Nov/2025 00:54:22] "GET /login HTTP/1.1" 200 -
+2025-11-20 00:54:22,490 [INFO] 127.0.0.1 - - [20/Nov/2025 00:54:22] "[36mGET /static/style2.css HTTP/1.1[0m" 304 -
+2025-11-20 00:54:24,451 [INFO] User logged in: admin
+2025-11-20 00:54:24,453 [INFO] 127.0.0.1 - - [20/Nov/2025 00:54:24] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-20 00:54:24,464 [INFO] 127.0.0.1 - - [20/Nov/2025 00:54:24] "GET /dashboard HTTP/1.1" 200 -
+2025-11-20 00:54:24,527 [INFO] 127.0.0.1 - - [20/Nov/2025 00:54:24] "[36mGET /static/style2.css HTTP/1.1[0m" 304 -
+2025-11-20 00:54:27,922 [INFO] User admin checked URL: http://login.bank.com-secure.net/ -> Phishing (ML Model Prediction)
+2025-11-20 00:54:27,924 [INFO] 127.0.0.1 - - [20/Nov/2025 00:54:27] "POST /dashboard HTTP/1.1" 200 -
+2025-11-20 00:54:27,964 [INFO] 127.0.0.1 - - [20/Nov/2025 00:54:27] "[36mGET /static/style2.css HTTP/1.1[0m" 304 -
+2025-11-20 00:55:43,268 [INFO] 127.0.0.1 - - [20/Nov/2025 00:55:43] "GET / HTTP/1.1" 200 -
+2025-11-20 00:55:43,326 [INFO] 127.0.0.1 - - [20/Nov/2025 00:55:43] "[36mGET /static/style2.css HTTP/1.1[0m" 304 -
+2025-11-20 00:55:47,097 [INFO] 127.0.0.1 - - [20/Nov/2025 00:55:47] "GET /login HTTP/1.1" 200 -
+2025-11-20 00:55:47,145 [INFO] 127.0.0.1 - - [20/Nov/2025 00:55:47] "[36mGET /static/style2.css HTTP/1.1[0m" 304 -
+2025-11-20 00:55:49,404 [INFO] User logged in: admin
+2025-11-20 00:55:49,405 [INFO] 127.0.0.1 - - [20/Nov/2025 00:55:49] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-20 00:55:49,424 [INFO] 127.0.0.1 - - [20/Nov/2025 00:55:49] "GET /dashboard HTTP/1.1" 200 -
+2025-11-20 00:55:49,488 [INFO] 127.0.0.1 - - [20/Nov/2025 00:55:49] "[36mGET /static/style2.css HTTP/1.1[0m" 304 -

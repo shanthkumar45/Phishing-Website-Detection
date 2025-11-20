@@ -1,0 +1,167 @@
+/* ============================================================
+   FULL LAVENDER–VIOLET THEME 🌸💜
+   ============================================================ */
+
+/* ------------------------------
+   GLOBAL
+   ------------------------------ */
+body {
+  min-height: 100vh;
+  font-family: "Inter", sans-serif;
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+/* LIGHT MODE — Lavender Aesthetic */
+.light-mode {
+  background: linear-gradient(135deg, #eae2ff 0%, #d6c8ff 50%, #ffffff 100%) !important;
+  color: #1a1333;
+}
+
+/* DARK MODE — Deep Violet Gradient */
+.dark-mode {
+  background: linear-gradient(135deg, #2a1f3d 0%, #1a0f29 50%, #0b0510 100%) !important;
+  color: #f3eaff;
+}
+
+/* Soft Lavender Shadows */
+.shadow-lavender {
+  box-shadow: 0 8px 20px rgba(185, 157, 255, 0.35);
+}
+
+/* ------------------------------
+   NAVBAR
+   ------------------------------ */
+.cyber-navbar {
+  background: linear-gradient(90deg, #5e4b8b, #7f66b1) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.cyber-navbar .nav-link,
+.cyber-navbar .navbar-brand {
+  color: #f7f0ff !important;
+  transition: color 0.2s ease;
+}
+
+.cyber-navbar .nav-link:hover {
+  color: #ffe9ff !important;
+}
+
+/* ------------------------------
+   BUTTONS
+   ------------------------------ */
+.btn-neon {
+  background: #b48cff;
+  color: #2e1b47;
+  border: none;
+  font-weight: 600;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(180, 140, 255, 0.6);
+  transition: 0.25s ease;
+}
+
+.btn-neon:hover {
+  background: #caa8ff;
+  box-shadow: 0 0 20px rgba(200, 160, 255, 0.8);
+}
+
+.btn-outline-neon {
+  border: 2px solid #b48cff;
+  color: #b48cff !important;
+  border-radius: 10px;
+}
+
+.btn-outline-neon:hover {
+  background: #b48cff;
+  color: #2e1b47 !important;
+}
+
+/* ------------------------------
+   CARDS
+   ------------------------------ */
+.cyber-card {
+  border-radius: 14px;
+  padding: 20px;
+  backdrop-filter: blur(10px);
+  transition: 0.3s ease;
+}
+
+.light-mode .cyber-card {
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(90, 50, 140, 0.25);
+  box-shadow: 0 8px 24px rgba(150, 110, 210, 0.15);
+}
+
+.dark-mode .cyber-card {
+  background: rgba(30, 20, 55, 0.7);
+  border: 1px solid rgba(200, 150, 255, 0.3);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+}
+
+/* Mini Cards */
+.cyber-mini-card {
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.light-mode .cyber-mini-card {
+  background: #faf5ff;
+  border: 1px solid #d8c7ff;
+}
+
+.dark-mode .cyber-mini-card {
+  background: rgba(50, 30, 80, 0.8);
+  border: 1px solid #b48cff;
+}
+
+/* ------------------------------
+   INPUTS
+   ------------------------------ */
+.cyber-input {
+  border-radius: 10px;
+  padding: 10px;
+  border: 1px solid #b48cff;
+}
+
+.light-mode .cyber-input {
+  background: #ffffff;
+  color: #2e1b47;
+}
+
+.dark-mode .cyber-input {
+  background: rgba(40, 20, 70, 0.8);
+  color: #f0eaff;
+}
+
+/* Focus glow */
+.cyber-input:focus {
+  border-color: #d4b3ff;
+  box-shadow: 0 0 8px rgba(180, 140, 255, 0.5);
+}
+
+/* ------------------------------
+   ICONS
+   ------------------------------ */
+.big-icon {
+  color: #b48cff;
+  font-size: 2rem;
+}
+
+/* ------------------------------
+   RESULT ANIMATION
+   ------------------------------ */
+@keyframes popIn {
+  0% { opacity: 0; transform: scale(0.9); }
+  60% { opacity: 1; transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.animate-pop {
+  animation: popIn 0.4s ease-out;
+}
+
+/* ------------------------------
+   LINKS
+   ------------------------------ */
+a { color: #8b5cff; }
+a:hover { color: #b387ff; }

@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="card">
+    <h1>Phishing Website Detection System</h1>
+    <p>
+        This tool helps you analyze URLs and detect potential phishing websites
+        based on simple heuristic rules like suspicious keywords, URL length, and more.
+    </p>
+    <p>
+        Login to access the detection dashboard and start checking URLs.
+    </p>
+    <a class="btn" href="{{ url_for('login') }}">Go to Login</a>
+</div>
+{% endblock %}
